@@ -1,0 +1,55 @@
+#box{
+    border: 2px;
+    margin: 80px;
+    padding: 10px;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    transition-property: background-color,transform;
+    cursor: pointer;
+    transition-duration: 2s;
+}
+
+#box:hover{
+    background-color: aqua;
+    transform: scale(2,2);
+}
+
+.box1{
+     border: 2px;
+    margin: 20px;
+    padding: 10px;
+    width:80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: green;
+    animation-name: circle-animation;
+    animation-duration:  1s;
+    position: relative;   
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    
+    
+}
+@keyframes circle-animation{
+    0%{background-color: chocolate; left:0%;}
+    50%{background-color: aqua;}
+    100%{background-color: green; left:100%}
+}
+
+
+@media screen and (max-width :768px) {
+    *{
+        background-color: bisque;
+    }
+    .box1{
+        width: 20px;
+        height: 20px;
+    }
+    
+}
+@media screen and (max-width :769px) and(max-width :1000px) {
+    *{
+        background-color: black;
+    }
+}
